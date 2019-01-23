@@ -12,7 +12,11 @@ Acceptance test:
 * Re-prompt upon attempt to 'shoot' on existing 'shot'
 
 3) As a player, I want to receive proper feedback upon a successful shot, so that I may determine my future actions into my own style of gameplay. I want to know when I've missed the enemy or hit the enemy (and if so, whether a ship has been sunk). If a ship is sunk, I want to be informed or be able to determine which ship has been sunk.
-Acceptance test:
+- Acceptance test: user is informed of every hit and miss each turn
+- Acceptance test: user is informed of CPU's ship being sunk
+- Acceptance test: user can determine if any of their ships are sunk
 
 4) As a player, I want to see the actions of myself and the CPU, so that I can determine what has been done and what I can do each round.
-Acceptance test:
+
+- Acceptance test: user can see previous actions as determined by hits and misses on opponent's board.
+- Acceptance test: user can see previous actions of CPU as determined by hits and misses on user's board.
