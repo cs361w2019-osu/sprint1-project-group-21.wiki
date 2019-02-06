@@ -1,5 +1,5 @@
 ## Rami - Regular State
-* sprint1-project-group-21/images/final regular state.jpg
+* https://raw.githubusercontent.com/cs361w2019-osu/sprint1-project-group-21/sprint2-task-2/images/final%20regular%20state.jpg
 
 ## wants:
 * introductory/splash screen (play, difficulty select)
