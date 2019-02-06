@@ -32,7 +32,7 @@ wants:
 
      <li>The console on the left third of the page will provide a welcome message, including a link to pop up instructions if the user chooses to read them</li>
 
-     <li>The center of the screen will by default, display blank enemy and home battleship game boards<li>
+     <li>The center of the screen will by default, display blank enemy and home battleship game boards</li>
 
      <li>Enemy ships and orientation will be shown, however the user does not know where they have been placed on the enemy board</li>
 
