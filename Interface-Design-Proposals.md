@@ -1,14 +1,14 @@
 Design: Score
-rami1: 4
-rami2: 4
-tyson2: 3
-tyson3: 3
+1. rami1: 4
+2. rami2: 4
+3. tyson2: 3
+3. tyson3: 3
 
-nichols1: 2
-nichols2: 1
-nichols3: 1
-rami3: 0
-tyson1: 0
+4. nichols1: 2
+5. nichols2: 1
+5. nichols3: 1
+6. rami3: 0
+6. tyson1: 0
 
 # Nolan
 Top Choices (more points, the better)
