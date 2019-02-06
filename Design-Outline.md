@@ -1,5 +1,5 @@
 ## Tyson - Error State
-*https://github.com/cs361w2019-osu/sprint1-project-group-21/blob/master/images/error_state.JPG
+* https://github.com/cs361w2019-osu/sprint1-project-group-21/blob/master/images/error_state.JPG
 
 ## Rami - Regular State
 * https://raw.githubusercontent.com/cs361w2019-osu/sprint1-project-group-21/master/images/final%20regular%20state.jpg
