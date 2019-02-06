@@ -23,3 +23,4 @@ wants:
 * upon ship sunk, overlay message briefly appears and fades ("ENEMY SHIP SUNK!")
 
 ## Nolan- Blank State
+Image Representation: https://github.com/cs361w2019-osu/sprint1-project-group-21/blob/master/images/BlankState.jpg
