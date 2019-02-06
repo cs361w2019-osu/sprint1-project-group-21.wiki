@@ -1,8 +1,14 @@
 # Nolan
 Top Choices (more points, the better)
-1. (3 pt) Tyson2 https://github.com/cs361w2019-osu/sprint1-project-group-21/blob/master/images/tyson2.JPG
-2. (2 pt) Rami2  https://github.com/cs361w2019-osu/sprint1-project-group-21/blob/master/images/rami2.JPG
-3. (1 pt) Nichols2 https://github.com/cs361w2019-osu/sprint1-project-group-21/blob/master/images/nichols2.JPG
+1. (3 pt) Tyson2 
+https://github.com/cs361w2019-osu/sprint1-project-group-21/blob/master/images/tyson2.JPG
+
+2. (2 pt) Rami2  
+https://github.com/cs361w2019-osu/sprint1-project-group-21/blob/master/images/rami2.JPG
+
+3. (1 pt) Nichols2 
+https://github.com/cs361w2019-osu/sprint1-project-group-21/blob/master/images/nichols2.JPG
+
 # Tyson
 1. https://github.com/cs361w2019-osu/sprint1-project-group-21/blob/master/images/tyson1.JPG
 2. https://github.com/cs361w2019-osu/sprint1-project-group-21/blob/master/images/tyson2.JPG
