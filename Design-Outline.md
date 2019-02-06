@@ -26,5 +26,5 @@ wants:
 <ul>
      <li>Image Representation of a blank state:</li>
      
-     <img src="https://github.com/cs361w2019-osu/sprint1-project-group-21/blob/master/images/BlankState.jpg">
+     <li><img src="https://github.com/cs361w2019-osu/sprint1-project-group-21/blob/master/images/BlankState.jpg"></li>
 </ul>
