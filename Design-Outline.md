@@ -23,8 +23,9 @@ wants:
 * upon ship sunk, overlay message briefly appears and fades ("ENEMY SHIP SUNK!")
 
 ## Nolan- Blank State
-Image Representation:<br>
-https://github.com/cs361w2019-osu/sprint1-project-group-21/blob/master/images/BlankState.jpg
+<ul>
+     <li>Image Representation:</li>
+     <li>https://github.com/cs361w2019-osu/sprint1-project-group-21/blob/master/images/BlankState.jpg</li>
 
 The image above represents our blank state- This is what the user should see first when approaching our game
 
@@ -43,3 +44,4 @@ The go button will begin the game
 The user can also select a difficulty if desired, however a general difficult setting will be used by default. Score calculations will vary depending on the difficulty. 
 
 The settings button will provide the user with UI settings and preferences if they are inclined to change them
+</ul>
