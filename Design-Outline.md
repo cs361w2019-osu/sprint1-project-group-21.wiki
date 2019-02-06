@@ -25,6 +25,6 @@ wants:
 ## Nolan- Blank State
 <ul>
      <li>Image Representation of a blank state:</li>
-     
-     <li><img src="https://raw.githubusercontent.com/cs361w2019-osu/sprint1-project-group-21/master/images/BlankState.jpg"/></li>
+     ![](https://raw.githubusercontent.com/cs361w2019-osu/sprint1-project-group-21/master/images/BlankState.jpg)
+
 </ul>
