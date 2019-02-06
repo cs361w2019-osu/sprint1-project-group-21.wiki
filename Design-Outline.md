@@ -21,3 +21,5 @@ wants:
 - grayed out ship buttons (and rotate button) when ship or all ships are validly placed
 * labeled grid (A-J, 0-9)
 * upon ship sunk, overlay message briefly appears and fades ("ENEMY SHIP SUNK!")
+
+## Nolan- Blank State
