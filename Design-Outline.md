@@ -23,4 +23,15 @@ wants:
 * upon ship sunk, overlay message briefly appears and fades ("ENEMY SHIP SUNK!")
 
 ## Nolan- Blank State
-Image Representation: https://github.com/cs361w2019-osu/sprint1-project-group-21/blob/master/images/BlankState.jpg
+Image Representation: 
+https://github.com/cs361w2019-osu/sprint1-project-group-21/blob/master/images/BlankState.jpg
+
+The image above represents our blank state- This is what the user should see first when approaching our game
+
+The console on the left third of the page will provide a welcome message, including a link to pop up instructions if the user chooses to read them
+
+The center of the screen will by default, display blank enemy and home battleship game boards
+
+Enemy ships and orientation will be shown, however the user does not know where they have been placed on the enemy board
+
+The user will be presented with ships next to their board
