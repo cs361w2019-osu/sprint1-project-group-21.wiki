@@ -1,14 +1,12 @@
-## Rami - Regular State
-* https://raw.githubusercontent.com/cs361w2019-osu/sprint1-project-group-21/sprint2-task-2/images/final%20regular%20state.jpg
-
-## wants:
+wants:
 * introductory/splash screen (play, difficulty select)
 - difficulty affects CPU ship placement and higher-level shooting decisions, difficulty affecting visibility, ship outline when sunk)
 * move history always-visible
 - mouseover show snapshot of game at that moment in game (grayscale)
-* win/lose outro splash screen with option to play again
+* win/lose outro console with option to play again
 - include stats or stat table (accuracy, # hits/misses, boats remaining)
-* settings/reset button to restart (toggle move history, ship health/stats)
+* settings/reset button to restart (toggle move history, ship health/stats, vertical/horizontal layout, etc.)
+- IMPORTANT: settings defaults: 
 * simple and clean icons for hit and miss
 - spirit of battleship?: outline of sunk ship (regardless, there will be sunk feedback)
 * ship placement screen with each ship, option to swap to vertical
