@@ -23,12 +23,13 @@ wants:
 * upon ship sunk, overlay message briefly appears and fades ("ENEMY SHIP SUNK!")
 
 ## Nolan- Blank State
+
 <ul>
      <li>Image Representation of a blank state:</li>
-[[https://github.com/username/repository/blob/master/img/octocat.png|alt=octocat]]
+[[https://raw.githubusercontent.com/cs361w2019-osu/sprint1-project-group-21/master/images/BlankState.jpg|alt=octocat]]
 
 
 
-     [[https://raw.githubusercontent.com/cs361w2019-osu/sprint1-project-group-21/master/images/BlankState.jpg|alt=blankState]]
+     
 
 </ul>
