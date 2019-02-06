@@ -1,3 +1,6 @@
+# Tyson - Error State
+https://github.com/cs361w2019-osu/sprint1-project-group-21/blob/master/images/error_state.JPG
+
 wants:
 * introductory/splash screen (play, difficulty select)
 - difficulty affects CPU ship placement and higher-level shooting decisions, difficulty affecting visibility, ship outline when sunk)
