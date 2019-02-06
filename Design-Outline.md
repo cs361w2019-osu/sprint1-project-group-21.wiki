@@ -1,4 +1,7 @@
-wants:
+## Rami - Regular State
+* sprint1-project-group-21/images/final regular state.jpg
+
+## wants:
 * introductory/splash screen (play, difficulty select)
 - difficulty affects CPU ship placement and higher-level shooting decisions, difficulty affecting visibility, ship outline when sunk)
 * move history always-visible
