@@ -1,11 +1,11 @@
 wants:
-* introductory/splash screen (difficulty select)
+* introductory/splash screen (play, difficulty select)
+- difficulty affects CPU ship placement and higher-level shooting decisions, difficulty affecting visibility, ship outline when sunk)
 * move history always-visible
-- mouseover show snapshot of game at that moment in game
-* difficulty mode (increased complexity in placement and shooting)
+- mouseover show snapshot of game at that moment in game (grayscale)
 * win/lose outro splash screen with option to play again
-- include stats or stat table
-* settings/reset button to restart
+- include stats or stat table (accuracy, # hits/misses, boats remaining)
+* settings/reset button to restart (toggle move history, ship health/stats)
 * simple and clean icons for hit and miss
 - spirit of battleship?: outline of sunk ship (regardless, there will be sunk feedback)
 * ship placement screen with each ship, option to swap to vertical
@@ -13,3 +13,4 @@ wants:
 - clear button to start over
 - grayed out ship buttons (and rotate button) when ship or all ships are validly placed
 * labeled grid (A-J, 0-9)
+* upon ship sunk, overlay message briefly appears and fades ("ENEMY SHIP SUNK!")
