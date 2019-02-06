@@ -28,14 +28,14 @@ Top Choices:
 2. (2 pt) nichols1
 3. (1 pt) rami1
 
-Design   Score
-rami1    4
-rami2    4
-tyson2   3
-tyson3   3
+Design: Score
+rami1: 4
+rami2: 4
+tyson2: 3
+tyson3: 3
 
-nichols1 2
-nichols2 1
-nichols3 1
-rami3    0
-tyson1   0
+nichols1: 2
+nichols2: 1
+nichols3: 1
+rami3: 0
+tyson1: 0
