@@ -25,7 +25,8 @@ wants:
 ## Nolan- Blank State
 <ul>
      <li>Image Representation of a blank state:</li>
-     <li><img src="https://github.com/cs361w2019-osu/sprint1-project-group-21/blob/master/images/BlankState.jpg"/></li>
+
+     <img src="https://github.com/cs361w2019-osu/sprint1-project-group-21/blob/master/images/BlankState.jpg"/>
      <li>The image above represents our blank state- This is what the user should see first when approaching our game</li>
      <li>The console on the left third of the page will provide a welcome message, including a link to pop up instructions if the user chooses to read them</li>
 
