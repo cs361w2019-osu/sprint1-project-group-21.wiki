@@ -24,5 +24,5 @@ wants:
 
 ## Nolan- Blank State
 <ul>
-
+     <li>Image Representation of a blank state:</li>
 </ul>
