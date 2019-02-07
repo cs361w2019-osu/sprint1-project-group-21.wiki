@@ -14,11 +14,11 @@ The results of the voting are as follows:
 9. Tyson #1: 0 pts
 
 # Top 3 Designs
-1. Rami #1
+Rami #1
 ![](https://github.com/cs361w2019-osu/sprint1-project-group-21/blob/master/images/rami1.jpg)
-2. Rami #2
+Rami #2
 ![](https://github.com/cs361w2019-osu/sprint1-project-group-21/blob/master/images/rami2.jpg)
-3. Tyson #3
+Tyson #3
 ![](https://github.com/cs361w2019-osu/sprint1-project-group-21/blob/master/images/tyson3.jpg)
 
 # Rami's Designs
