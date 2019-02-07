@@ -46,8 +46,8 @@ The results of the voting are as follows:
 ![](https://github.com/cs361w2019-osu/sprint1-project-group-21/blob/master/images/tyson3.JPG)
 
 # Rami's Selection
-1. (3 pt) [Tyson #3]([Rami #1](https://github.com/cs361w2019-osu/sprint1-project-group-21/blob/master/images/tyson3.jpg)
-2. (2 pt) [Nichols #1]([Rami #1](https://github.com/cs361w2019-osu/sprint1-project-group-21/blob/master/images/nichols1.jpg)
+1. (3 pt) [Tyson #3)(https://github.com/cs361w2019-osu/sprint1-project-group-21/blob/master/images/tyson3.jpg)
+2. (2 pt) [Nichols #1](https://github.com/cs361w2019-osu/sprint1-project-group-21/blob/master/images/nichols1.jpg)
 3. (1 pt) [Rami #1](https://github.com/cs361w2019-osu/sprint1-project-group-21/blob/master/images/rami1.jpg)
 
 # Nichols' Selection
