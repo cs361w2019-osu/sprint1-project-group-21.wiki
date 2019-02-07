@@ -14,12 +14,12 @@ The results of the voting are as follows:
 9. Tyson #1: 0 pts
 
 # Top 3 Designs
-Rami #1
+### Rami #1
 ![](https://github.com/cs361w2019-osu/sprint1-project-group-21/blob/master/images/rami1.jpg)
-Rami #2
+### Rami #2
 ![](https://github.com/cs361w2019-osu/sprint1-project-group-21/blob/master/images/rami2.jpg)
-Tyson #3
-![](https://github.com/cs361w2019-osu/sprint1-project-group-21/blob/master/images/tyson3.jpg)
+### Tyson #3
+![](https://github.com/cs361w2019-osu/sprint1-project-group-21/blob/master/images/tyson3.JPG)
 
 # Rami's Designs
 1.
@@ -46,7 +46,7 @@ Tyson #3
 ![](https://github.com/cs361w2019-osu/sprint1-project-group-21/blob/master/images/tyson3.JPG)
 
 # Rami's Selection
-1. (3 pt) [Tyson #3)(https://github.com/cs361w2019-osu/sprint1-project-group-21/blob/master/images/tyson3.jpg)
+1. (3 pt) [Tyson #3])(https://github.com/cs361w2019-osu/sprint1-project-group-21/blob/master/images/tyson3.jpg)
 2. (2 pt) [Nichols #1](https://github.com/cs361w2019-osu/sprint1-project-group-21/blob/master/images/nichols1.jpg)
 3. (1 pt) [Rami #1](https://github.com/cs361w2019-osu/sprint1-project-group-21/blob/master/images/rami1.jpg)
 
