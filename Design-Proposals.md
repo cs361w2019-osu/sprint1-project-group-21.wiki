@@ -6,8 +6,7 @@ The results of the voting are as follows:
 1. Rami #1: 4 pts
 2. Rami #2: 4 pts
 3. Tyson #3: 3 pts
-The proposal "Tyson #2" was cut-off as it was agreed "Tyson #3" best suited the final implementation.
-4. Tyson #2: 3 pts
+4. Tyson #2: 3 pts - cut off upon agreement
 5. Nichols #1: 2 pts
 6. Nichols #2: 1 pt
 7. Nichols #3: 1 pt
@@ -15,11 +14,12 @@ The proposal "Tyson #2" was cut-off as it was agreed "Tyson #3" best suited the 
 9. Tyson #1: 0 pts
 
 # Top 3 Designs
-1.[Rami #1](https://github.com/cs361w2019-osu/sprint1-project-group-21/blob/master/images/rami1.jpg)
-2.
-[Rami #2](https://github.com/cs361w2019-osu/sprint1-project-group-21/blob/master/images/rami2.jpg)
-3.
-[Tyson #3](https://github.com/cs361w2019-osu/sprint1-project-group-21/blob/master/images/tyson3.jpg)
+1. Rami #1
+![](https://github.com/cs361w2019-osu/sprint1-project-group-21/blob/master/images/rami1.jpg)
+2. Rami #2
+![](https://github.com/cs361w2019-osu/sprint1-project-group-21/blob/master/images/rami2.jpg)
+3. Tyson #3
+![](https://github.com/cs361w2019-osu/sprint1-project-group-21/blob/master/images/tyson3.jpg)
 
 # Rami's Designs
 1. ![](https://github.com/cs361w2019-osu/sprint1-project-group-21/blob/master/images/rami1.jpg)
