@@ -4,6 +4,7 @@
 
 # Efficiency
 * The simplicity of the game lends itself to an efficient user interface because of the small amount of in-game actions.
+* Game control buttons are grouped together to help the user know where to look to accomplish a specific task.
 
 # Memorability
 * The user interface is simple and logically laid out.
@@ -13,3 +14,4 @@
 
 # Satisfaction
 * The design is aesthetically pleasing and easy to use.
+* The user is given messages when they win or lose either congratulating them or encouraging them to try again.
