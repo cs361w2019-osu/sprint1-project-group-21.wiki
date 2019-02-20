@@ -9,6 +9,7 @@ Conversation: The captain's quarters act as a normal part of a ship that takes t
 
 Confirmation:
 
+***
 
 Card: "As a user, I want to be able to use a 'sonar pulse' weapon that allows me to see enemy ships within a radius, so that the game is more complex"
 
@@ -16,6 +17,8 @@ Conversation: The sonar pulse weapon reveals enemy ship positions within ~3 bloc
 
 Confirmation:
 
+
+***
 
 Card: "As a user, I want to be able to use many different types of ships, so that the game is more interesting"
 
